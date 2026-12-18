@@ -1,0 +1,20 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 7 – # DESAFIO 3 - ABERTO – TEMA LIVRE
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: João é a pessoa que tem menos dinheiro entre os sete irmãos?
+"""
+#Boas Práticas
+joão = int(input("Digite o saldo de 'João':"))
+bruno = int(input("Digite o saldo de 'Bruno'':"))
+pedro = int(input("Digite o saldo de 'Pedro':"))
+maria = int(input("Digite o saldo de 'Maria':"))
+thales = int(input("Digite o saldo de 'Thales':"))
+lucy = int(input("Digite o saldo de 'Lucy':"))
+tiago = int(input("Digite o saldo de 'Tiago':"))
+
+if joão > bruno and joão > pedro and joão > maria and joão > thales and joão > lucy and joão > tiago:
+
+  print ("joão não é quem tem menos dinheiro")
+if joão < bruno and joão < pedro and joão < maria and joão < thales and joão < lucy and joão < tiago:
+  print("joão é quem tem menos dinheiro")
