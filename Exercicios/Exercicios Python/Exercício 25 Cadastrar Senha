@@ -1,0 +1,33 @@
+"""
+---------------------------------------------------------------
+DATA. 09/05/2023
+PROGRAM-ID: AULA 11 - AT2 - PROG. 27 - Cadastrar Senha
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Neste Programa, variável senha é uma string que armazena o valor que o usuário irá cadastrar. A string é utilizada em uma condição que verifica se ela tem pelo menos 8 caracteres. Se a condição for verdadeira, a mensagem "Senha cadastrada com sucesso!" é exibida. Caso contrário, a mensagem "A senha deve ter pelo menos 8 caracteres." é exibida
+---------------------------------------------------------------"""
+#Boas Práticas
+senha = input("\nDigite uma senha para cadastrar:")
+
+for tentativa in range(3):
+  if len(senha) < 8:
+    senha = input("\nA senha deve ter pelo menos 8 caracteres. Tente novamente:")
+  else:
+    print("\nSenha cadastrada com sucesso!")
+  break;
+else:
+    print("\nVocê excedeu o número máximo de tentativas.")
+  
+
+print("CONTADOR EM COLUNA \n")
+for x in range(0, 10):
+    print(x)
+print()
+
+x = 1
+print("contador progressivo")
+print("___________\n")
+while x <= 20:
+ print(x)
+ x += 1
+print()
+
