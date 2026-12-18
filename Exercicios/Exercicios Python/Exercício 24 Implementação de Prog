@@ -1,0 +1,28 @@
+"""
+----------------------------------------------------------------
+DATA. 02/05/2023
+PROGRAM-ID: AULA 10 – AULA 10 – AT5 - DEVs- IMPLEMENTAÇÃO DE PROG.
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Define um laço de repetição que irá iterar pelos valores no intervalo de [0, 10]
+   Na linha 12, solicita ao usuário que insira um número inteiro, linha 15, utiliza a função range para criar um intervalo de valores e percorre esse intervalo com um loop for.
+   Na linha 18, cria uma string com os valores a serem impressos na tela, que são separados por vírgulas e passados como argumentos para a função "print()"
+----------------------------------------------------------------
+"""
+#Boas Práticas
+num = int(input("Digite o número 1: "))
+print()
+for i in range(1, 11):
+  resultado = num * i
+  print(num, "x", i, "=", resultado)
+print()
+num = int(input("Digite o número 2: "))
+print()
+for i in range(1, 11):
+  resultado = num * i
+  print(num, "x", i, "=", resultado) 
+print()
+num = int(input("Digite o número 3: "))
+print()
+for i in range(1, 11):
+  resultado = num * i
+  print(num, "x", i, "=", resultado)
