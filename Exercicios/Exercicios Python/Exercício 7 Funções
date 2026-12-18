@@ -1,0 +1,73 @@
+"""
+DATA. 28/03/2023
+PROGRAM-ID. Aula 05 exemplo 01 
+AUTOR/DEV. Gustavo Nunes
+"""
+"Variáveis de tipos numéricos são criadas quando você atribui um valor a elas"
+a = 1 #int
+b = 2.0 #float
+d = 1j #complex
+# Para verificar o tipo de qualquer objeto em python, use a type()função:
+print(type(a))
+print(type(b))
+print(type(d))
+print("_________________________________________\n")
+#Int, ou integer, é um número inteiro, positivo ou negativo contendo um ou mais decimais.
+Q = 10 
+W = 2335321
+E = 35.3 
+print(type(Q))
+print(type(W))
+print(type(E))
+print("_________________________________________\n")
+
+#Float, ou "número de ponto flutuante" é um número, positivo ou negativo, contendo um ou mais decimais.
+t = 176 
+y = 2335.5321
+u = 20.23
+print(type(t))
+print(type(y))
+print(type(u))
+print("_________________________________________\n")
+
+#float também pode ser um número cientíafico com um "e" para indicar a potência de 10.
+a = 35e3
+s = 8e10
+d = 20e8
+print(type(a))
+print(type(s))
+print(type(d))
+print("____________________________________________________\n")
+
+
+"""Os números complexos são escritos com um "j" como parte imaginária: 
+Os números complexos têm aplicações em várias áreas da ciência, como no estudo de fluxo de fluidos para o entendimento do comportamento aerodinâmico em automóveis e aeronaves e na mecânica quântica, no estudo das propriedades energéticas dos átomos e das moléculas."""
+U = 3+5j
+i = 5j
+o = -5j
+print(type(U))
+print(type(i))
+print(type(o))
+print("____________________________________________________\n")
+
+#converter de um tipo para outro com métodos int (), float()e :complex()
+m = 1   #int
+f = 2.0 #float
+g = 1j  #complex
+
+#converter de int para float:
+l = float(m)
+
+#converter de float para int:
+k = int(f)
+
+#converter de int para complex:
+h = complex(g)
+
+print(l)
+print(k)
+print(h)
+print("\n")
+print(type(l))
+print(type(k))
+print(type(h))
