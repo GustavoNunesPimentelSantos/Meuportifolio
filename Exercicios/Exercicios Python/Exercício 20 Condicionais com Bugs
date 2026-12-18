@@ -1,0 +1,26 @@
+"""
+DATA. 18/04/2023
+PROGRAM-ID: AULA 8 - AT2- DUPLAS - AULA 8 - AT2- PROG. 21 TESTE CONDICIONAL COM BUGs
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Condicional com bugs
+"""
+
+#solicita ao usuário que digite um número
+número = int(input("Digite um número inteiro:" ))
+#verifica se o número é par ou ímpar
+if número%2 == 0:
+#Se o número for divisível por 2 (ou seja, se o resto da divisão por 2 for 0)
+   print(" é um número par.")
+else:
+#Caso contrário, o programa exibe
+   print(" é um número ímpar.")
+
+
+# Teste Python, solicita ao usuário que digite um número 
+numero = int(input("Digite um número inteiro: ")) 
+# verifica se o número é par ou ímpar 
+if numero % 2 = 0 
+ #Se o número for divisível por 2 (ou seja, se o resto da divisão por 2 for 0) print('O número é par.') 
+else: 
+ #Caso contrário, o programa exibe 
+ print(f"{valor} é um número ímpar.")
