@@ -1,0 +1,23 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 3 - DUPLAS DEVs - PROG. 15 – No PAR OU ÍM
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Par ou Ímpar
+"""
+#Boas Práticas
+
+número = int(input("Qual seu número da sorte?:"))
+
+if número%2:
+  print("Esse número é Impar")
+
+else:
+  print("Esse número é Par")
+
+escolher = int(input("Escolha um número ?:"))
+
+if número%2:
+  print("esse número e ímpar ele tras sorte !")
+
+else:
+  print("esse número e par, ele não costuma trazer sorte")
