@@ -1,0 +1,7 @@
+nome = 'Gustavo' # Uma string
+idade = 18       # Um valor inteiro
+altura = 1.75    # Um valor em ponto flutuante
+
+print(nome)   # Gustavo
+print(idade)  # 18
+print(altura) # 1.75
