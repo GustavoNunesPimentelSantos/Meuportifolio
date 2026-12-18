@@ -1,0 +1,43 @@
+"""
+DATA. 28/03/2023
+PROGRAM-ID. Aula 05 PROG.13 TÍTULO
+AUTOR/DEV. Gustavo Nunes
+DESCRIÇÃO. No programa faremos um calendário que mostra o mês que o usuário digitou.
+"""
+mês = int(input("Digite um número entre 1 a 12:"))
+if mês == 1:
+  print("Janeiro")
+ 
+if mês == 2:
+ print("Fevereiro")
+ 
+if mês == 3:
+  print("Março")
+
+if mês == 4:
+  print("Abril")
+
+if mês == 5:
+  print("Maio")
+  
+if mês == 6:
+  print("Junho")
+
+if mês == 7:
+  print("Julho")
+
+if mês == 8:
+  print("Agosto")
+
+if mês == 9:
+  print("Setembro")
+
+if mês == 10:
+  print("Outubro")
+
+if mês == 11:
+  print("Novembro")
+  
+if mês == 12:
+  print("Dezembro")
+
