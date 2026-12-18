@@ -1,0 +1,18 @@
+""" Média do aluno
+DATA. 21/03/2023
+PROGRAM-ID. PROG.10 Média do aluno(a)
+AUTOR/DEV. Valter Sales e João Silva
+DESCRIÇÃO. Entrada, armazenamento, processamento e saída de dados
+"""
+
+AV1 = 6
+AV2 = 3
+media = (AV1+AV2)/2
+nome = "Maria Gabriely"
+materia = "programação de computadores"
+print("Nome do aluno: ", nome)  
+print("Disciplina: ", materia)
+print("Primeira nota:%.2f \ m segunda nota: %.2f" %(AV1, AV2))
+print("media: ", media)
+
+
