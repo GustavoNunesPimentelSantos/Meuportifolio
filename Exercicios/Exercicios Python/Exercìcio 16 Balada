@@ -1,0 +1,21 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 5 – DUPLAS DEVs - PROG. 17 – ENTRAR NA BALADA
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: ENTRAR NA BALADA
+"""
+#Boas Práticas
+
+nome = input("Qual é o seu nome?:")
+país = input("Qual é o seu país?:")
+estado = input("Qual é o seu estado?:")
+endereço = input("Qual é o seu endereço?:")
+
+idade = int(input("Quantos anos você tem?:"))
+
+if idade >= 18:
+ print("Pode entrar na balada")
+
+if idade < 18:
+ print("Volte para casa criança.")
+  
