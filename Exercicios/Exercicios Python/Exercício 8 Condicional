@@ -1,0 +1,58 @@
+"""
+DATA. 28/03/2023
+PROGRAM-ID. Aula 05 exemplo 02
+AUTOR/DEV. Gustavo Nunes
+"""
+#Strings em python são colocadas entre aspas simples ou duplas.
+print("Scrum")
+print("Scrum")
+print("__________________________________________________\n")
+
+#A atribuição de uma string a uma variáriavel é feita com o nome da variável seguido por um sinal de igual e a string:
+p = "Daily scrum"
+print(p)
+print("____________________________________________________\n")
+
+#Pode atribuir uma string  de várias linhas a uma variável usando três aspas:
+h = """O Time Scrum identifica as mudanças mais úteis  para melhorar sua eficácia. \n as melhorias mais impactantes são abordadas o mais rápido possível. \nEles podem até ser adicionados ao Sprint Backlog para o próximo Sprint."""
+print(h)
+print("____________________________________________________\n")
+
+#Como muitas outras linguagens de programação populares, as strings em python são matrizes de bytes que representam caracteres unicode.
+#obtenha o caractere na posição 1 (lembre-se que o primeiro caractere tem a posição 0) conta espaços:
+a = "sprint duração de um mês"
+print(a[1])
+print(a[4])
+print(a[7])
+print(a[9])
+print(a[10])
+print(a[17])
+print(a[6])
+print('___________________________________________\n')
+
+#Para obter o comprimento de uma string, use a len()função.
+D = "cuscuz"
+print(len(D))
+b = "Eventos Scrum"
+print(len(b))
+c = "O objetivo da Retrospectiva da Sprint é planejar maneiras de aumentar a qualidade e a eficácia"
+print(len(c))
+print('___________________________________________\n')
+
+#Para verificar se uma determinada frase ou caractere está presente em uma string, pofrmos usar a palavra-chave in.
+txt = "0 eventos SCRUM são projetados especificamente para permitir a transparência necessária."
+print("SCRUM" in txt)
+print("SCRUM" in txt)
+print("projetados" in txt)
+print('___________________________________________\n')
+
+#Imprimir apenas se "timebox" estiver presente:
+txt = "o timebox é uma estratégia de gestão do tempo baseada em metas que ajuda a aumentar a produtividade e a reduzir a procrstinação."
+if "timebox" in txt:
+  print("sim,'timebox' está presente.")
+  print('_____________________________\n')
+
+#Para verificar se uma determinada frase ou caractere não está presente em uma string, podemos usar a palavra-chave not  in.
+
+if "bola" not in txt:
+  print("A palavra 'bola' não está presente")
