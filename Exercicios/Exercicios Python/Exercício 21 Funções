@@ -1,0 +1,12 @@
+"""
+DATA. 02/05/2023
+PROGRAM-ID: AULA 10 – AT2 - PROG. 22 - FUNÇÕES
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Programa definimos uma função chamada imprimir_dobro que recebe um número como parâmetro e imprime o dobro dele. Em seguida, chamamos essa função passando o número 5 como argumento. Isso resultará na impressão da frase "O dobro de 5 é 10! no console.
+"""""""""""""""""""""""""""""""""""""""""""""""""""
+#Boas práticas
+#Define uma função que recebe um número e imprime o dobro do mesmo.
+def imprimir_dobro(número):
+       print("O dobro de", número, "é", número * 2)
+#Retorna a função para imprimir duas vezes o valor de 5.
+imprimir_dobro (5)
