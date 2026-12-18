@@ -1,0 +1,43 @@
+"""Arquivo 3 Criando Variáveis"""
+"""
+DATA. 21/03/2023
+PROGRAM-ID. PROG.X Criando Variáveis
+AUTOR/DEV. Valter Sales
+DESCRIÇÃO. Python não tem comando para declarar uma variável.
+Uma variável é criada no momento em que você atribui um valor a ela.
+"""
+x = 5
+y = "João"
+print(x)
+print(y)
+#Agora que você entendeu, vamos praticar "Altere As Variaveis e o valor de cada uma"
+#Faça esse teste pelo menos 3 vezes 
+A = 10
+B = "Tulipa"
+print (A)
+print (B)
+
+# As variáveis não precisam ser declaradas com nenhum tipo especifico e podem até muder de tipo depois de terem sido definidas.
+x = 4 # x é do tipo int
+x =  "Scrum" # agora é do tipon str
+print(x)
+
+
+c = str('3') # c será '3'
+y = int(3) # y será 3
+z = float(3) # z será 3.0
+#se você deseja especifica o tipo de dados de uma variável isso pode ser feito com a conversão.
+print(c)
+print(y)
+print(z)
+
+#type () função Obter o tipo de dados de uma variável.
+x = 15
+y = "José"
+print (type(x))
+print (type(y))
+
+#As variáveis de string podem ser declaradas usando aspas simples ou duplas:
+v = "Renata"
+v = 'Renata'
+print(v)
