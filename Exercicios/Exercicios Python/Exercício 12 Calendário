@@ -1,0 +1,66 @@
+"""
+DATA. 04/04/2023
+PROGRAM-ID. Aula 06 Exemplo 1
+AUTOR/DEV. Gustavo Nunes
+DESCRIÇÃO. No programa faremos um calendário que mostra o mês que o usuário digitou.
+"""
+print(20 + 6)
+print(20 - 6)
+print(20 * 6)
+print(20/ 6)
+print("______________________________________________\n")
+"""Operadores aritméticos são usados com valores numéricos para executar operações matemáticas comuns com variáveis:"""
+seis = 6
+três = 3
+soma = seis + três
+print(soma) # Resultado: 9
+subtracao = seis- três
+print(subtracao) # Resultado: 3
+multiplicacao = seis * três
+print(multiplicacao)
+# Resultado: !8
+divisao = seis / três
+print(divisao) # Resultado: 2
+divisao_interna = seis // três
+print(divisao_interna) # Resultado 2
+modulo = seis % três
+print(modulo) # Resultado: 0
+exponenciacao = seis ** três
+print(exponenciacao) # Resultado: 108
+print("___________________________________________________\n")
+#Os operadores de atribuiçôes são usados ¨para atribuir valores a variáveis:
+x = 5
+print(x)
+x += 3
+print(x)
+x = 5
+x -= 3
+print(x)
+x = 5
+x *= 3
+print(x)
+x = 5
+x /= 3
+print(x)
+x = 5
+x%=3 #0 operador % é chamado módulo e nada mais é que o resto de divisão.
+print(x)
+print("_______________________________\n")
+
+#Operadores de comparação são usados para comprar dois valores:
+var = 5
+
+if var == 5: #igual a - verifica se um valor é igual ao outro
+   print  ('os valores são iguais')
+
+if var != 7:#Diferente de - verifica se um valor é diferente ao outro
+ print('o valor não é igual a 7')
+
+if var > 2: #Maior que - Verifica se um valor é maior que outro
+ print('o valor da variável é maior de 2')
+
+if var >= 5: #Maior ou igual - Verifica se um valor é maior ou igual ao outro
+  print('O valor da variável é maior ou igual a 5')
+   
+  if var < 7: #Menor que = Verifica se um valor é menor que outro
+   print('O valor da variável é menor do que 7')
