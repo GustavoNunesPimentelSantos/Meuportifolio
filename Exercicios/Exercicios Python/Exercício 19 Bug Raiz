@@ -1,0 +1,16 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 6 – DUPLAS DEVS - PROG. 18 BUGs RAIZ
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Números para calcular a raíz
+"""
+#Boas Práticas
+import math
+
+Num = float(input("Digite um número positivo para calcular a raiz :"))
+
+if Num > 0:
+  raiz = math.sqrt(Num)
+print(f"A raiz quadrada de {Num} é {raiz}")
+
+print("Não existe raíz quadrada de números negativos")
