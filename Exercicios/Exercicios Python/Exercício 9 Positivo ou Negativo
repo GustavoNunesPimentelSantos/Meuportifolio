@@ -1,0 +1,27 @@
+"""
+DATA. 28/03/2023
+PROGRAM-ID. Aula 05 PROG.13 TÍTULO Exemplo 3
+AUTOR/DEV. Gustavo Nunes
+"""
+#Compara dois valores, a expressão é avaliada e o Python retorna a resposta booleana
+print(11>9)
+print(12 == 10)
+print("-----------------------------------------------\n")
+
+#Executar uma condição em uma instrução if, o Python retorna True ou False:
+t = 200
+o = 33
+if o > t:
+   print("o é maior que t")
+else:
+  print("o não é maior que t")
+print("-----------------------------------------------\n")
+
+
+#Numero positivo ou negativo
+numero = int(input("digite um número inteiro"))
+if numero > 0:
+  print("você digitou um número positivo")
+else:
+  print("você digitou um número negativo"),
+  print("_______________________________\n")
