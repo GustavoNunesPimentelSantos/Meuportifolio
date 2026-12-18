@@ -1,0 +1,34 @@
+"""
+DATA. 04/04/2023
+PROGRAM-ID. Aula 06 Prog.14 TITULO
+AUTOR/DEV. Gustavo Nunes
+DESCRIÇÃO. No programa faremos uma calculadora que realiza operações matemáticas como: soma, subtração, multiplicacao, divisão, divisão interna e exponenciacao com valores aleatórios
+"""
+um = 1
+dois = 2
+três = 3
+quatro = 4
+cinco = 5
+seis = 6
+vinte_e_sete = 27
+setenta_e_um = 71
+oitomil = 8000
+milhão = 1000000
+print("soma = milhão + três")
+soma = milhão + três
+print(soma) # Resultado: 1000003
+print("subtração = milhão - cinco")
+subtracao = milhão - cinco
+print(subtracao) # Resultado: 999995
+print("multiplicação = setenta_e_um * milhão")
+multiplicacao = setenta_e_um * milhão
+print(multiplicacao) # Resultado: 18
+print("divisao = oitomil / milhão")
+divisao = oitomil / milhão
+print(divisao) # Resultado: 0.008
+print("divisao_interna = vinte_e_sete // três")
+divisao_interna = vinte_e_sete // três
+print(divisao_interna) # Resultado; 9
+exponenciacao = milhão ** vinte_e_sete
+print(exponenciacao) # Resultado: 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000...
+print("___________________________________________________\n")
