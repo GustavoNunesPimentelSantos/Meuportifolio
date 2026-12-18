@@ -1,0 +1,24 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 2 – PROG. 14 - CNH
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: If/Else
+"""
+#Boas Práticas
+
+nome = input("Qual é o seu nome?:")
+minhaidade = int(input("Quantos anos você tem?:"))
+
+if minhaidade >= 18:
+ print("Parabéns, você pode tirar CNH")
+
+if minhaidade < 18:
+ print("Calma! você ainda não tem idade suficiente para tirar a CNH.")
+
+meucarro = int(input("Qual é o valor de seu carro?:"))
+
+if meucarro > 25000:
+  print("esse carro é muito bom !")
+
+if meucarro < 25000:
+  print("esse carro não é bom ")
