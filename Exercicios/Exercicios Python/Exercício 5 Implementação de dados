@@ -1,0 +1,15 @@
+"""
+DATA. 21/03/2023
+PROGRAM-ID. PROG.11 Implementação de dados
+AUTOR/DEV. Gustavo Nunes 
+DESCRIÇÃO. Entrada, armazenamento, processamento e saída de dados
+"""
+
+nome = input ("Qual é seu nome?: ")
+matéria = input("Qual a sua matéria? :")
+AV1 = input("Digite a nota da av1:")
+AV2 = input("Digite a nota da av2:")
+media = (float(AV1) + float(AV2))/2
+print("Nome do aluno: ", nome)  
+print("Disciplina: ", matéria)
+print("media: ", media)
