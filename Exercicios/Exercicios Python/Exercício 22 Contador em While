@@ -1,0 +1,32 @@
+"""
+----------------------------------------------------------------
+DATA. 02/05/2023
+PROGRAM-ID: AULA 10 – AT4 – DEVs - PROG. 24 CONTADOR EM while
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Define um laço de rpetição que irá iterar pelos valores no intervalo [0, 10]
+----------------------------------------------------------------
+"""
+#Boas práticas
+# Contador com while
+x = 1
+print("contador progressivo")
+print("___________\n")
+while x <= 10:
+  print(x)
+  x += 1
+print()
+y = 10
+print("contador regressivo")
+print("____________\n")
+while y >= 1:
+  print(y)
+  y -= 1
+print ()
+z = 10
+print("contador progressivo")
+print("____________\n")
+while z <= 20:
+  print(z)
+  z += 1
+print()
+
