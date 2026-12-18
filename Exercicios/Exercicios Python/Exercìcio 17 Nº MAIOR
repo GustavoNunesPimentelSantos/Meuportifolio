@@ -1,0 +1,16 @@
+"""
+DATA. 11/04/2023
+PROGRAM-ID: AULA 7 - ATIVIDADE 4 - DUPLAS DEVs - PROG. 16 – Nº MAIOR
+AUTOR/DEV: Gustavo Nunes
+DESCRIÇÃO: Nº MAIOR
+"""
+#Boas Práticas
+a = int(input("digite um valor para A:"))
+b = int(input("digite um valor para B:"))
+c = int(input("digite um valor para C:"))
+d = int(input("digite um valor para D:"))
+e = int(input("digite um valor para E:"))
+if b > a and b > c and b > d and b > e:
+  print ("O maior valor é o B")
+if b > a and b < c and b < d and b < e:
+  print(" B não é o menor valor")
